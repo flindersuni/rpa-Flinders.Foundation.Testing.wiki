@@ -6,6 +6,6 @@ This is used to work around a known issue that prevents dynamic paths in InvokeW
 
 | Name | Purpose | Direction | Type | Default Value |
 | ---- | ------- | --------- | ---- | ------------- |
-|TestRunnerFilePath|The path to the test case that is to be executed|In|String||
+|TestRunnerFilePath|The full path to the test TestFramework\TestRunner.xaml file|In|String||
 |ExistingTestCaseFilePath|The existing path to the test case specified in the test runner file that needs to be replaced.|In|String||
 |NewTestCaseFilePath|The new path to the test case to be specified in the test runner file.|In|String||
